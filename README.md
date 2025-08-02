@@ -49,6 +49,6 @@ make
 --- To obtained examples on how to run it
 more example
 
-
+--- Once your ref tables are generated, run the R script ScriptForGit.R for ABCRF
 
 
