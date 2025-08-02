@@ -68,7 +68,7 @@ cat myHeader TableSumStatRiceFirstSamplingTemp >  MyTableREALDataFirstSampling
 # At this time, we have generated 2 tables called
 # TableSumStatNet189121516 and MyTableREALDataFirstSampling
 
-#   we can now run the ABC R script ...
+#   we can now run the ABC R script : ScripForGit.R
 
 # # End of  Prior associated to Table 9 # # 
 
