@@ -1,0 +1,111 @@
+
+# # # Example on how to fill the reference table # # #
+
+# to begin, to see how the arguments of simSnapNetABCRF
+./simSnapNetABCRF 
+
+# in our example, we consider 12 000 sites, 14 000 simulations, 
+# 625 sets of 4 varieties for computing sum stat based on Patterson, 
+# 3125 sets of 5 varieties for computing sum stat based on DFOIL
+# 3 will be the seed of our random generator
+
+# # Prior associated to Table 9 of the main manuscript # # 
+
+# simulate data from Network1 
+./simSnapNetABCRF  -s 0.1  12000 14000 625 3125 3 Network1 > TableSumStatNet1
+
+# simulate data from Network8
+./simSnapNetABCRF  -s 0.1  12000 14000 625 3125 3 Network8 > TableSumStatNet8
+
+# simulate data from Network9
+./simSnapNetABCRF  -s 0.1  12000 14000 625 3125 3 Network9 > TableSumStatNet9
+
+# simulate data from Network12
+./simSnapNetABCRF  -s 0.1  12000 14000 625 3125 3 Network12 > TableSumStatNet12
+
+# simulate data from Network15
+./simSnapNetABCRF  -s 0.1  12000 14000 625 3125 3 Network15 > TableSumStatNet15
+
+# simulate data from Network16 and also compute summary stats on real data
+./simSnapNetABCRF -sr 0.1 allChrFirstSampling.txt 12000 14000 625 3125 3 Network16
+ > TableSumStatNet16
+
+# Prepare the whole reference table for running ABC RF #
+
+# remove header
+sed '1d' TableSumStatNet8  > TableSumStatNet8NoHead
+
+# remove header
+sed '1d' TableSumStatNet9  > TableSumStatNet9NoHead
+
+# remove header
+sed '1d' TableSumStatNet12  > TableSumStatNet12NoHead
+
+# remove header
+sed '1d' TableSumStatNet15  > TableSumStatNet15NoHead
+
+# remove header
+sed '1d' TableSumStatNet16  > TableSumStatNet16NoHeadTemp
+
+head -14000 TableSumStatNet16NoHeadTemp > TableSumStatNet16NoHead
+
+
+# concatenate simulated data from Networks 1, 8, 9, 12, 15, 16
+cat  TableSumStatNet1 TableSumStatNet8NoHead TableSumStatNet9NoHead
+ TableSumStatNet12NoHead TableSumStatNet15NoHead TableSumStatNet16NoHead >  TableSumStatNet189121516
+
+# prepare results on real data
+
+# extract header of Sum Stat table
+head -1 TableSumStatNet1 > myHeader
+  
+# extract Sum Stat computed on real data
+tail -1 TableSumStatNet16 > TableSumStatRiceFirstSamplingTemp
+
+# concatenate header and and SumStat computed on real data
+cat myHeader TableSumStatRiceFirstSamplingTemp >  MyTableREALDataFirstSampling
+ 
+# At this time, we have generated 2 tables called
+# TableSumStatNet189121516 and MyTableREALDataFirstSampling
+
+#   we can now run the ABC R script ...
+
+# # End of  Prior associated to Table 9 # # 
+
+
+# # # Other examples # # # 
+
+# If you want to run the other maker sampling, do the same procedure with the file  allChrSecondSampling.txt  
+# only this line will change 
+./simSnapNetABCRF -sr 0.1 allChrSecondSampling.txt  12000 14000 625 3125 3 Network16
+ > TableSumStatNet16
+ 
+
+# Here are the different options for priors associated to other Tables
+
+# Prior associated to  Table 10
+./simSnapNetABCRF   0.005  12000 14000 625 3125 3 Network1 > TableSumStatNet1
+
+# Prior associated to  Table 11
+./simSnapNetABCRF -sp  0.1 0.005  12000 14000 625 3125 3 Network1 > TableSumStatNet1
+
+# Prior  associated to Table 12
+./simSnapNetABCRF -p  0.005  12000 14000 625 3125 3 Network1 > TableSumStatNet1
+ 
+# Prior associated to Table 13
+./simSnapNetABCRF -st  0.1 0.1  12000 14000 625 3125 3 Network1 > TableSumStatNet1
+
+# Prior associated to Table 14
+./simSnapNetABCRF -t  0.1 12000 14000 625 3125 3 Network1 > TableSumStatNet1
+
+# Prior associated to Table 15
+./simSnapNetABCRF -spt 0.1 0.005 0.1 12000 14000 625 3125 3 Network1 > TableSumStatNet1
+
+# Prior Table 16
+./simSnapNetABCRF -pt  0.005 0.1  12000 14000 625 3125 3 Network1 > TableSumStatNet1
+
+
+
+
+
+
