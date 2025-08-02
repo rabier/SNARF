@@ -36,7 +36,7 @@ Note that "SimSnappNet" is built on the software "SimSnapp" written by David Bry
 
 D. Bryant, R. Bouckaert, J. Felsenstein, N.A. Rosenberg, A. RoyChoudhury : Inferring Species Trees Directly from Biallelic Genetic Markers: Bypassing gene trees in a full coalescent analysis. (Molecular Biology and Evolution, Volume 29, Issue 8, 2012) 
 
-In folder, "myHybridSnappNetABCRF", you will find the C++ code
+In folder, "mySimSnappNetABCRF", you will find the C++ code
 
 Have a look at the example file to figure out how to run SimSnappNetABCRF
 
