@@ -1,4 +1,4 @@
- # "A hybrid method, combining SnappNet and Approximate Bayesian Computation Random Forest, for phylogenetic network inference : application to the rice domestication process in Asia"
+ # "A hybrid method, combining a phylogenetic method and Approximate Bayesian Computation Random Forest, for phylogenetic network inference : application to the rice domestication process in Asia"
 
 The authors are
 
