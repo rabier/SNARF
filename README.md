@@ -18,8 +18,9 @@ The authors are
 
 
 In this repository, you will find the materials and the analyses presented in our manuscript. 
-SNARF is a hybrid approach to infer phylogenetic networks.
 
+## About SNARF
+SNARF is a hybrid approach to infer phylogenetic networks.
 SNARF combines:
 - a mathematical phylogenetic method, SnappNet
 - a powerful machine learning classifier, Approximate Bayesian Computation Random Forest (ABC-RF).
