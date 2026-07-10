@@ -15,6 +15,15 @@ The authors are
           (3) LIRMM, Univ. Montpellier, CNRS, Montpellier, France
  
           (4) AGAP, CIRAD, Montpellier, France 
+
+
+In this repository, you will find the materials and the analyses presented in our manuscript. 
+SNARF is a hybrid approach to infer phylogenetic networks.
+
+SNARF combines:
+- a mathematical phylogenetic method, SnappNet
+- a powerful machine learning classifier, Approximate Bayesian Computation Random Forest (ABC-RF).
+
           
 ## SnappNet in a Bayesian framework
 In the folder `OneVarietyPerGroup`, you will find DataSets 1-17  with the 2 samplings.
