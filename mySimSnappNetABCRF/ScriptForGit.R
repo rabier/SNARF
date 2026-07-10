@@ -67,7 +67,7 @@ myData <- data.frame(myModelIndex, MyTableSimulatedDataNoMissing[ ,-1])
 realDataPredict<-predict(Model.rf, sumstaObs, myData, ntree=1000)
 
 
-## Erreur out of bag ###
+## Error out of bag ###
 
 err.abcrf(Model.rf,training=myData)
 
