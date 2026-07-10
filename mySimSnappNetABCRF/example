@@ -75,7 +75,7 @@ cat myHeader TableSumStatRiceFirstSamplingTemp >  MyTableREALDataFirstSampling
 
 # # # Other examples # # # 
 
-# If you want to run the other maker sampling, do the same procedure with the file  allChrSecondSampling.txt  
+# If you want to run the other marker sampling, do the same procedure with the file  allChrSecondSampling.txt  
 # only this line will change 
 ./simSnapNetABCRF -sr 0.1 allChrSecondSampling.txt  12000 14000 625 3125 3 Network16
  > TableSumStatNet16
