@@ -26,16 +26,16 @@ SNARF combines:
 - a powerful machine learning classifier, Approximate Bayesian Computation Random Forest (ABC-RF).
 
           
-## SnappNet in a Bayesian framework
+## SnappNet in a Bayesian framework (step 1)
 In the folder `OneVarietyPerGroup`, you will find DataSets 1-17  with the 2 samplings.
 For each analysis, you will find a file called `SummaryTopology` (= a summary of the topologies sampled by SnappNet in the MCMC framework), 
 a file `MaximumAPosteriori` (= the MAP network found by SnappNet) and the nexus file containing the genomic data.
 
-## SnappNet in a penalized likelihood framework
+## SnappNet in a penalized likelihood framework (step 2)
 In the folder `16Network`, you will find DataSets 18-21 with the 2 samplings, and the sub folder Network 1-16 (i.e. with the studied topology).
 For each analysis (i.e. for a given topology), you will find a file LogFile.tar.gz (= likelihood values , etc ...) , MLNetwork (= the maximum likelihood network), NetworkFile (= all the networks sampled)
 
-## SimSnappNet for Approximate Bayesian Computation Random Forest (SimSnappNetABCRF)
+## SimSnappNet for Approximate Bayesian Computation Random Forest (SimSnappNetABCRF)   (step 3)
 
 Our C++ simulator "SimSnappNetABCRF" is a new version of the simulator "SimSnappNet" published in 
 
